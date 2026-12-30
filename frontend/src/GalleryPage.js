@@ -11,7 +11,7 @@ function GalleryPage() {
     <div className="site-shell svc-page gallery-page">
       <div className="announcement">
         <span className="announcement-dot" />
-        <span>VISUAL IDEAS / REAL PROJECT POSSIBILITIES</span>
+        <span>BNB COMMUNITY / DESIGN DISCOVERY</span>
         <a href="/services#enquiry">START YOUR PROJECT <Arrow /></a>
       </div>
       <header className="site-header">
@@ -31,14 +31,14 @@ function GalleryPage() {
       <main>
         <section className="section-wrap gallery-intro">
           <div className="gallery-intro-top">
-            <div className="eyebrow"><span className="eyebrow-line" /> DESIGN DIRECTIONS / CURATED BY BNB</div>
+            <div className="eyebrow"><span className="eyebrow-line" /> EXPLORE ORIGINAL DESIGN DIRECTIONS</div>
             <span className="gallery-intro-index">12 CONCEPTS — 06 SERVICES</span>
           </div>
           <div className="gallery-intro-grid">
-            <h1>Find the look.<br /><span>Build your own.</span></h1>
+            <h1>Discover your next<br /><span>digital experience.</span></h1>
             <div className="gallery-intro-aside">
-              <p>Explore website styles, layouts and color palettes across all six services. Pick a direction you like, and we'll shape a real website around your business.</p>
-              <a href="/services#enquiry">Already have a brief? Let's talk <Arrow /></a>
+              <p>Browse original website concepts, visual styles and color palettes. Find a direction that feels right for your brand, then explore its details or request a tailored build.</p>
+              <a href="/services#enquiry">Have a project in mind? Let's talk <Arrow /></a>
             </div>
           </div>
         </section>
