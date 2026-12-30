@@ -6,6 +6,7 @@ import ServicesPage from './ServicesPage';
 import ServiceDetailPage from './ServiceDetailPage';
 import AdminLeadsPage from './AdminLeadsPage';
 import GalleryPage from './GalleryPage';
+import GalleryConceptPage from './GalleryConceptPage';
 import PrivacyPage from './PrivacyPage';
 import StorePage from './StorePage';
 import AdminStorePage from './AdminStorePage';
@@ -19,6 +20,7 @@ root.render(
         <Route path="/" element={<App />} />
         <Route path="/services" element={<ServicesPage />} />
         <Route path="/gallery" element={<GalleryPage />} />
+        <Route path="/gallery/:conceptId" element={<GalleryConceptPage />} />
         <Route path="/privacy" element={<PrivacyPage />} />
         <Route path="/store" element={<StorePage />} />
         <Route path="/admin/store" element={<AdminStorePage />} />
