@@ -1,4 +1,5 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useMemo, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { services } from './servicesData';
 import { galleryConcepts, galleryStyles } from './galleryData';
 import './GalleryFeed.css';
@@ -14,9 +15,7 @@ function GalleryFeed({ compact = false }) {
   const [style, setStyle] = useState('All styles');
   const [search, setSearch] = useState('');
   const [sort, setSort] = useState('featured');
-  const [activeId, setActiveId] = useState(null);
-
-  const active = galleryConcepts.find((item) => item.id === activeId);
+  const navigate = useNavigate();
   const visible = useMemo(() => {
     const source = compact
       ? galleryConcepts.filter((item, index, items) => items.findIndex((other) => other.serviceId === item.serviceId) === index)
@@ -34,16 +33,6 @@ function GalleryFeed({ compact = false }) {
     if (sort === 'category') return filtered.sort((a, b) => a.category.localeCompare(b.category) || a.title.localeCompare(b.title));
     return filtered;
   }, [compact, category, style, search, sort]);
-
-  useEffect(() => {
-    if (!activeId) return undefined;
-
-    const onEscape = (event) => {
-      if (event.key === 'Escape') setActiveId(null);
-    };
-    document.addEventListener('keydown', onEscape);
-    return () => document.removeEventListener('keydown', onEscape);
-  }, [activeId]);
 
   const quoteLink = (item) =>
     '/services?service=' + encodeURIComponent(item.serviceId) +
@@ -86,10 +75,10 @@ function GalleryFeed({ compact = false }) {
 
       <div className="inspo-grid">
         {visible.map((item, index) => (
-          <button className="inspo-card" key={item.id} type="button" onClick={() => setActiveId(item.id)} aria-label={'Preview ' + item.title + ' ' + item.subtitle}>
+          <button className="inspo-card" key={item.id} type="button" onClick={() => navigate('/gallery/' + item.id)} aria-label={'Explore ' + item.title + ' ' + item.subtitle}>
             <span className="inspo-card-image">
               <img src={item.image} alt={item.title + ' — ' + item.subtitle + ' concept website preview'} width="1200" height="800" loading={index < 3 ? 'eager' : 'lazy'} decoding="async" />
-              <span className="inspo-image-hover">View design <Arrow /></span>
+              <span className="inspo-image-hover">Explore concept <Arrow /></span>
               <span className="inspo-image-label">DESIGN CONCEPT</span>
             </span>
             <span className="inspo-card-content">
@@ -112,22 +101,7 @@ function GalleryFeed({ compact = false }) {
         <a className="inspo-view-all" href="/gallery">Explore the full design feed <span>12 CONCEPTS / 6 SERVICES</span> <Arrow /></a>
       )}
 
-      {active && (
-        <div className="inspo-modal-backdrop" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setActiveId(null); }}>
-          <div className="inspo-modal" role="dialog" aria-modal="true" aria-label={active.title + ' design concept'}>
-            <button className="inspo-close" type="button" onClick={() => setActiveId(null)} aria-label="Close design preview">✕</button>
-            <div className="inspo-modal-image"><img src={active.image} alt={'Large ' + active.title + ' design concept preview'} width="1200" height="800" /></div>
-            <div className="inspo-modal-detail">
-              <span className="inspo-modal-label">{active.category.toUpperCase()} / {active.style.toUpperCase()} / VISUAL REFERENCE</span>
-              <h3>{active.title}</h3>
-              <p>{active.description}</p>
-              <div className="inspo-modal-palette">{active.colors.map((color) => <span key={color}><i style={{ background: color }} />{color.toUpperCase()}</span>)}</div>
-              <a href={quoteLink(active)} className="inspo-modal-cta">Build something like this <Arrow /></a>
-              <small>This is a visual direction, not an existing client site or a ready-made template. We'll tailor the final experience to your brand.</small>
-            </div>
-          </div>
-        </div>
-      )}
+}
     </div>
   );
 }
