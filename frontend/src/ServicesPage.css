@@ -82,3 +82,37 @@
 @media(max-width:1050px){.svc-hero{gap:35px}.svc-hero-art{min-height:400px}.svc-brief-layout{gap:35px}.svc-top-nav{gap:16px}.svc-top-nav a{font-size:10px}.svc-card{padding:21px}.svc-card h3{font-size:22px}}
 @media(max-width:780px){.svc-top-nav{gap:12px}.svc-top-nav a{font-size:9px}.svc-header-cta{display:none}.svc-hero{grid-template-columns:1fr;padding-top:70px;padding-bottom:75px;gap:40px}.svc-hero-copy{max-width:650px}.svc-hero-art{min-height:380px}.svc-hero-micro{margin-top:40px}.svc-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.svc-steps{grid-template-columns:repeat(2,1fr)}.svc-brief-layout{grid-template-columns:1fr;gap:30px}.svc-brief-intro h2{max-width:550px}.svc-brief-note{margin-top:20px}.svc-brief-form{max-width:650px}.svc-ribbon-end{display:none}}
 @media(max-width:550px){.svc-page .site-header{flex-wrap:wrap;height:auto;min-height:82px;padding:16px 20px;gap:14px}.svc-top-nav{width:100%;justify-content:space-between;order:2;margin:0;gap:9px;overflow:auto}.svc-top-nav a{font-size:9px}.svc-hero{padding-top:64px;padding-bottom:65px}.svc-hero h1{font-size:clamp(52px,13vw,68px)}.svc-hero-copy>p:not(.svc-hero-micro){font-size:12px}.svc-hero-art{min-height:330px}.svc-art-window{width:83%;height:225px}.svc-art-content{padding:29px 22px}.svc-art-content strong{font-size:43px}.svc-art-content i{font-size:7px;margin-top:20px}.svc-ribbon-inner{min-height:62px;gap:12px;font-size:8px}.svc-categories{padding-top:75px;padding-bottom:80px}.svc-heading{display:block}.svc-heading h2{font-size:53px}.svc-heading>p{margin-top:20px}.svc-card-grid{grid-template-columns:1fr;margin-top:32px}.svc-card{min-height:310px}.svc-card h3{margin-top:28px}.svc-process{padding:75px 0}.svc-steps{gap:25px;margin-top:40px}.svc-step h3{font-size:22px;margin:24px 0 10px}.svc-step p{font-size:10px}.svc-options{padding-top:75px;padding-bottom:75px}.svc-option-grid{grid-template-columns:1fr;margin-top:32px}.svc-option{min-height:280px;padding:28px}.svc-option h3{margin-top:35px}.svc-brief-section{padding:75px 0}.svc-brief-intro h2{font-size:50px}.svc-brief-form{padding:22px}.svc-hero-actions{gap:15px;flex-wrap:wrap}}
+
+
+/* Compact project-intake page aligned with the discovery home */
+.bnb-project-page{background:#fafbf8}
+.bnb-project-nav{margin-left:auto}
+.bnb-project-hero{padding-top:82px;padding-bottom:76px}
+.bnb-project-hero h1{font-size:clamp(58px,7vw,86px);line-height:.94;letter-spacing:-.08em;margin:22px 0}
+.bnb-project-hero h1 em,.bnb-project-form-intro h2 em{font-style:normal;color:#8da094}
+.bnb-project-hero>p{font-size:13px;line-height:1.9;color:#6d786f;max-width:570px}
+.bnb-project-steps{display:flex;gap:28px;flex-wrap:wrap;border-top:1px solid #e2e8e1;margin-top:42px;padding-top:18px}
+.bnb-project-steps span{font-size:10px;color:#738075}
+.bnb-project-steps b{font:9px var(--mono);color:#16b98a;margin-right:8px}
+.bnb-project-form-section{background:#f0f3ee;border-top:1px solid #e2e8e1;padding:75px 0 90px}
+.bnb-project-form-wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:65px;align-items:start}
+.bnb-project-form-intro h2{font-size:clamp(45px,5vw,64px);line-height:.98;letter-spacing:-.075em;margin:20px 0}
+.bnb-project-form-intro>p{font-size:12px;line-height:1.9;color:#6b776d;max-width:350px}
+.bnb-project-assurance{display:flex;align-items:center;gap:13px;margin-top:35px;padding-top:20px;border-top:1px solid #dbe3da}
+.bnb-project-assurance>span{font-size:23px;color:#16b98a}
+.bnb-project-assurance strong,.bnb-project-assurance small{display:block}
+.bnb-project-assurance strong{font-size:11px}
+.bnb-project-assurance small{font-size:9px;color:#7b877d;margin-top:5px}
+.bnb-project-form-card{background:#fff;border:1px solid #e0e6df;border-radius:14px;padding:27px;box-shadow:0 8px 28px #17231c05}
+.bnb-project-form-card .enquiry-section{padding:0;background:transparent}
+.bnb-project-form-card .section-wrap{width:100%;margin:0}
+.bnb-project-form-card .enquiry-layout{display:block}
+.bnb-project-form-card .enquiry-intro{display:none}
+.bnb-project-form-card .enquiry-form{padding:0;background:transparent;box-shadow:none}
+.bnb-project-form-card .enquiry-form h2{font-size:24px;letter-spacing:-.05em;margin:0 0 20px}
+.bnb-project-form-card .enquiry-form>p{font-size:11px;color:#78847a}
+.bnb-project-form-card .enquiry-form label{font-size:10px}
+.bnb-project-form-card .enquiry-form input,.bnb-project-form-card .enquiry-form textarea,.bnb-project-form-card .enquiry-form select{border-radius:8px;border-color:#e1e7e0;font-size:12px}
+.bnb-project-form-card .enquiry-form button{border-radius:8px}
+@media(max-width:850px){.bnb-project-form-wrap{grid-template-columns:1fr;gap:30px}.bnb-project-form-intro>p{max-width:500px}.bnb-project-assurance{margin-top:20px}}
+@media(max-width:700px){.bnb-project-hero{padding-top:58px;padding-bottom:55px}.bnb-project-hero h1{font-size:clamp(52px,13vw,68px)}.bnb-project-hero>p{font-size:11px}.bnb-project-steps{gap:12px 18px;margin-top:28px}.bnb-project-form-section{padding:55px 0 65px}.bnb-project-form-intro h2{font-size:49px}.bnb-project-form-card{padding:18px}.bnb-project-page .site-header{height:70px;padding:0 20px}.bnb-project-nav{gap:16px;margin-left:10px}.bnb-project-nav a{font-size:10px}}

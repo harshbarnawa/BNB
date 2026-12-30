@@ -1,0 +1,146 @@
+{
+  "marquee": {
+    "eyebrow": "INDEPENDENT DIGITAL STUDIO — BRAND / DESIGN / DEVELOPMENT",
+    "action": "HAVE A PROJECT?",
+    "items": [
+      "BRAND STRATEGY",
+      "DIGITAL EXPERIENCES",
+      "WEBSITE DESIGN",
+      "DEVELOPMENT",
+      "CREATIVE DIRECTION",
+      "PRODUCT THINKING"
+    ]
+  },
+  "hero": {
+    "media": [
+      {
+        "type": "image",
+        "src": "https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=1400&q=88",
+        "alt": "Immersive installation with vibrant light and colour",
+        "position": "center"
+      },
+      {
+        "type": "image",
+        "src": "https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=900&q=88",
+        "alt": "Colourful graphic design and printed creative work",
+        "position": "center"
+      }
+    ]
+  },
+  "capabilities": [
+    {
+      "tag": "IDENTITY",
+      "title": "Brand & identity",
+      "description": "A distinct point of view, brought to life through strategy, identity and visual systems that feel like you.",
+      "service": "business",
+      "artLabel": "MAKE YOUR MARK",
+      "media": {
+        "type": "image",
+        "src": "https://images.unsplash.com/photo-1634942536790-253d9c3b6c7d?auto=format&fit=crop&w=1000&q=88",
+        "alt": "Bold brand identity and art direction",
+        "position": "center"
+      }
+    },
+    {
+      "tag": "WEB",
+      "title": "Websites & commerce",
+      "description": "Beautifully considered websites and online stores designed to turn a first impression into a real connection.",
+      "service": "commerce",
+      "artLabel": "BUILT FOR WHAT'S NEXT",
+      "media": {
+        "type": "image",
+        "src": "https://images.unsplash.com/photo-1547657774-2a5b1d4e8f2d?auto=format&fit=crop&w=1000&q=88",
+        "alt": "Modern website interface on a laptop",
+        "position": "center"
+      }
+    },
+    {
+      "tag": "DIGITAL",
+      "title": "Digital products",
+      "description": "Useful platforms, dashboards and custom experiences that make complex things feel simple.",
+      "service": "custom",
+      "artLabel": "MAKE IT WORK BETTER",
+      "media": {
+        "type": "image",
+        "src": "https://images.unsplash.com/photo-1559028006-448665bd7c7f?auto=format&fit=crop&w=1000&q=88",
+        "alt": "Digital product interface and creative workspace",
+        "position": "center"
+      }
+    }
+  ],
+  "feature": {
+    "eyebrow": "A LITTLE LESS ORDINARY / 02",
+    "title": "The internet is full of",
+    "emphasis": "same-same.",
+    "description": "Your business isn't a template. Your digital presence shouldn't feel like one either. We combine sharp thinking and thoughtful execution to make something with its own point of view.",
+    "action": "MAKE SOMETHING DISTINCTIVE",
+    "caption": "A MORE CONSIDERED DIGITAL WORLD",
+    "media": {
+      "type": "image",
+      "src": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1600&q=88",
+      "alt": "Colourful retro-futurist creative visual installation",
+      "position": "center"
+    }
+  },
+  "projects": [
+    {
+      "type": "BRAND / DIGITAL",
+      "title": "The bold point of view",
+      "description": "Expressive identity and campaign energy",
+      "service": "portfolio",
+      "reference": "ruby-creative",
+      "media": {
+        "type": "image",
+        "src": "https://images.unsplash.com/photo-1550859492-d5da9d8e45f3?auto=format&fit=crop&w=1300&q=88",
+        "alt": "Abstract bold colour and creative direction",
+        "position": "center"
+      }
+    },
+    {
+      "type": "WEB / EXPERIENCE",
+      "title": "A quieter kind of luxury",
+      "description": "Editorial layouts with room to breathe",
+      "service": "business",
+      "reference": "oak-stone",
+      "media": {
+        "type": "image",
+        "src": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1300&q=88",
+        "alt": "Minimal architectural interior with warm material palette",
+        "position": "center"
+      }
+    },
+    {
+      "type": "PRODUCT / INTERFACE",
+      "title": "Clarity in every detail",
+      "description": "Purposeful interface and product thinking",
+      "service": "saas",
+      "reference": "atlas-analytics",
+      "media": {
+        "type": "image",
+        "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1300&q=88",
+        "alt": "Data dashboard with charts and interface",
+        "position": "center"
+      }
+    }
+  ],
+  "process": [
+    {
+      "title": "Get to the good question",
+      "description": "We start with your goals, your audience and the real problem worth solving."
+    },
+    {
+      "title": "Find the right direction",
+      "description": "We shape the strategy, creative direction and experience before the pixels pile up."
+    },
+    {
+      "title": "Make it real",
+      "description": "We design, build, refine and hand over something ready to do its job."
+    }
+  ],
+  "closing": {
+    "eyebrow": "HAVE A GOOD ONE IN MIND?",
+    "title": "Let's make",
+    "emphasis": "it happen.",
+    "action": "TELL US WHAT YOU'RE BUILDING"
+  }
+}

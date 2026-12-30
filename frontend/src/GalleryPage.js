@@ -11,7 +11,7 @@ function GalleryPage() {
     <div className="site-shell svc-page gallery-page">
       <div className="announcement">
         <span className="announcement-dot" />
-        <span>VISUAL IDEAS / REAL PROJECT POSSIBILITIES</span>
+        <span>BNB COMMUNITY / DESIGN DISCOVERY</span>
         <a href="/services#enquiry">START YOUR PROJECT <Arrow /></a>
       </div>
       <header className="site-header">
@@ -31,14 +31,14 @@ function GalleryPage() {
       <main>
         <section className="section-wrap gallery-intro">
           <div className="gallery-intro-top">
-            <div className="eyebrow"><span className="eyebrow-line" /> DESIGN DIRECTIONS / CURATED BY BNB</div>
+            <div className="eyebrow"><span className="eyebrow-line" /> IMAGINE WHAT YOUR BUSINESS COULD BECOME</div>
             <span className="gallery-intro-index">12 CONCEPTS — 06 SERVICES</span>
           </div>
           <div className="gallery-intro-grid">
-            <h1>Find the look.<br /><span>Build your own.</span></h1>
+            <h1>Ideas for your business.<br /><span>Possibilities without limits.</span></h1>
             <div className="gallery-intro-aside">
-              <p>Explore website styles, layouts and color palettes across all six services. Pick a direction you like, and we'll shape a real website around your business.</p>
-              <a href="/services#enquiry">Already have a brief? Let's talk <Arrow /></a>
+              <p>Think of this as a creative feed—not a catalogue of templates. Explore future-facing website concepts, imagine them for your business, and find the visual direction that makes you want to build.</p>
+              <a href="/services#enquiry">Found your direction? Let's build <Arrow /></a>
             </div>
           </div>
         </section>
@@ -51,8 +51,8 @@ function GalleryPage() {
           <div className="section-wrap gallery-cta-inner">
             <div>
               <div className="eyebrow"><span className="eyebrow-line" /> YOUR BRAND. YOUR STYLE.</div>
-              <h2>See a direction you like?<br /><span>Make it yours.</span></h2>
-              <p>These concepts are starting points, not pre-built products. Tell us what you love and what your business actually needs.</p>
+              <h2>Imagine it for your brand.<br /><span>Then bring it to life.</span></h2>
+              <p>A concept can spark the idea. BNB can shape it into a website made for your business, your audience and your goals.</p>
             </div>
             <a className="button button-light" href="/services#enquiry">Request a custom quote <Arrow /></a>
           </div>
