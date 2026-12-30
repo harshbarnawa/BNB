@@ -101,7 +101,6 @@ function GalleryFeed({ compact = false }) {
         <a className="inspo-view-all" href="/gallery">Explore the full design feed <span>12 CONCEPTS / 6 SERVICES</span> <Arrow /></a>
       )}
 
-}
     </div>
   );
 }
