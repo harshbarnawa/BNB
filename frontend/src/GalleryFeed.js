@@ -1,5 +1,4 @@
 import { useMemo, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
 import { services } from './servicesData';
 import { galleryConcepts, galleryStyles } from './galleryData';
 import './GalleryFeed.css';
@@ -15,7 +14,7 @@ function GalleryFeed({ compact = false }) {
   const [style, setStyle] = useState('All styles');
   const [search, setSearch] = useState('');
   const [sort, setSort] = useState('featured');
-  const navigate = useNavigate();
+  const [selected, setSelected] = useState(null);
   const visible = useMemo(() => {
     const source = compact
       ? galleryConcepts.filter((item, index, items) => items.findIndex((other) => other.serviceId === item.serviceId) === index)
@@ -71,7 +70,7 @@ function GalleryFeed({ compact = false }) {
 
       <div className="inspo-grid">
         {visible.map((item, index) => (
-          <button className="inspo-card" key={item.id} type="button" onClick={() => navigate('/gallery/' + item.id)} aria-label={'Explore ' + item.title + ' ' + item.subtitle}>
+          <button className="inspo-card" key={item.id} type="button" onClick={() => setSelected(item)} aria-label={'Explore ' + item.title + ' ' + item.subtitle}>
             <span className="inspo-card-image">
               <img src={item.image} alt={item.title + ' — ' + item.subtitle + ' concept website preview'} width="1200" height="800" loading={index < 3 ? 'eager' : 'lazy'} decoding="async" />
               <span className="inspo-image-hover">Explore concept <Arrow /></span>
@@ -88,6 +87,24 @@ function GalleryFeed({ compact = false }) {
           </button>
         ))}
       </div>
+
+      {selected && (
+        <div className="inspo-modal-backdrop" role="presentation" onClick={() => setSelected(null)}>
+          <section className="inspo-modal" role="dialog" aria-modal="true" aria-labelledby="inspo-modal-title" onClick={(event) => event.stopPropagation()}>
+            <button className="inspo-close" type="button" aria-label="Close concept details" onClick={() => setSelected(null)}>×</button>
+            <div className="inspo-modal-image"><img src={selected.image} alt={selected.title + ' website design concept'} /></div>
+            <div className="inspo-modal-detail">
+              <span className="inspo-modal-label">{selected.category.toUpperCase()} / {selected.style.toUpperCase()} / DESIGN DIRECTION</span>
+              <h3 id="inspo-modal-title">{selected.title}</h3>
+              <strong className="inspo-modal-subtitle">{selected.subtitle}</strong>
+              <p>{selected.description}</p>
+              <div className="inspo-modal-palette">{selected.colors.map((color) => <span key={color}><i style={{background:color}} />{color.toUpperCase()}</span>)}</div>
+              <a className="inspo-modal-cta" href={'/services?service=' + encodeURIComponent(selected.serviceId) + '&package=custom&reference=' + encodeURIComponent(selected.id) + '#enquiry'}>Make this direction yours <Arrow /></a>
+              <small>We’ll tailor the visual direction, content and functionality to your business. This is inspiration—not a pre-built template.</small>
+            </div>
+          </section>
+        </div>
+      )}
 
       {!visible.length && <div className="inspo-empty">No concepts match those filters. Try another service or style.</div>}
 
