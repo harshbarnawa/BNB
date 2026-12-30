@@ -119,8 +119,8 @@ function App() {
         <section className="gallery-section" id="gallery">
           <div className="section-wrap">
             <div className="section-heading gallery-heading">
-              <div><div className="eyebrow"><span className="eyebrow-line" /> THE BNB DESIGN GALLERY</div><h2>Find your look.<br /><span>Let's build it.</span></h2></div>
-              <div className="heading-aside"><p>Browse original visual concepts across all six service categories. Pick a style you love and request something tailored to your brand.</p><a className="text-link" href="/gallery">See all design ideas <ArrowRight /></a></div>
+              <div><div className="eyebrow"><span className="eyebrow-line" /> THE BNB DESIGN GALLERY</div><h2>Imagine your business.<br /><span>In a new light.</span></h2></div>
+              <div className="heading-aside"><p>A creative feed of possibilities for your business. Find a direction that sparks something—and let’s build a version that’s yours.</p><a className="text-link" href="/gallery">See all design ideas <ArrowRight /></a></div>
             </div>
             <GalleryFeed compact />
           </div>
