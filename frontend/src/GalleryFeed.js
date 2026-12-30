@@ -34,10 +34,6 @@ function GalleryFeed({ compact = false }) {
     return filtered;
   }, [compact, category, style, search, sort]);
 
-  const quoteLink = (item) =>
-    '/services?service=' + encodeURIComponent(item.serviceId) +
-    '&package=custom&reference=' + encodeURIComponent(item.id) + '#enquiry';
-
   return (
     <div className={compact ? 'inspo-feed inspo-feed-compact' : 'inspo-feed'}>
       {!compact && (
