@@ -1,4 +1,5 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import StudioMedia from './StudioMedia';
 import { services } from './servicesData';
 import { galleryConcepts, galleryStyles } from './galleryData';
 import './GalleryFeed.css';
@@ -15,6 +16,13 @@ function GalleryFeed({ compact = false }) {
   const [search, setSearch] = useState('');
   const [sort, setSort] = useState('featured');
   const [selected, setSelected] = useState(null);
+
+  useEffect(() => {
+    if (!selected) return undefined;
+    const onKeyDown = (event) => { if (event.key === 'Escape') setSelected(null); };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [selected]);
   const visible = useMemo(() => {
     const source = compact
       ? galleryConcepts.filter((item, index, items) => items.findIndex((other) => other.serviceId === item.serviceId) === index)
@@ -72,7 +80,7 @@ function GalleryFeed({ compact = false }) {
         {visible.map((item, index) => (
           <button className="inspo-card" key={item.id} type="button" onClick={() => setSelected(item)} aria-label={'Explore ' + item.title + ' ' + item.subtitle}>
             <span className="inspo-card-image">
-              <img src={item.image} alt={item.title + ' — ' + item.subtitle + ' concept website preview'} width="1200" height="800" loading={index < 3 ? 'eager' : 'lazy'} decoding="async" />
+              <StudioMedia media={item.media || { type: 'image', src: item.image, alt: item.title + ' — ' + item.subtitle + ' concept website preview' }} />
               <span className="inspo-image-hover">Explore concept <Arrow /></span>
               <span className="inspo-image-label">DESIGN CONCEPT</span>
             </span>
@@ -92,7 +100,7 @@ function GalleryFeed({ compact = false }) {
         <div className="inspo-modal-backdrop" role="presentation" onClick={() => setSelected(null)}>
           <section className="inspo-modal" role="dialog" aria-modal="true" aria-labelledby="inspo-modal-title" onClick={(event) => event.stopPropagation()}>
             <button className="inspo-close" type="button" aria-label="Close concept details" onClick={() => setSelected(null)}>×</button>
-            <div className="inspo-modal-image"><img src={selected.image} alt={selected.title + ' website design concept'} /></div>
+            <div className="inspo-modal-image"><StudioMedia media={selected.media || { type: 'image', src: selected.image, alt: selected.title + ' website design concept' }} /></div>
             <div className="inspo-modal-detail">
               <span className="inspo-modal-label">{selected.category.toUpperCase()} / {selected.style.toUpperCase()} / DESIGN DIRECTION</span>
               <h3 id="inspo-modal-title">{selected.title}</h3>
@@ -111,7 +119,7 @@ function GalleryFeed({ compact = false }) {
       <p className="inspo-disclaimer">Original BNB design concepts for visual inspiration, not launched client projects or interactive demos. Final design, features and deliverables are agreed per project.</p>
 
       {compact && (
-        <a className="inspo-view-all" href="/gallery">Explore the full design feed <span>12 CONCEPTS / 6 SERVICES</span> <Arrow /></a>
+        <a className="inspo-view-all" href="#inspiration">Explore the full design feed <span>12 CONCEPTS / 6 SERVICES</span> <Arrow /></a>
       )}
 
     </div>
