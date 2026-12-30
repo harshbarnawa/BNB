@@ -13,6 +13,7 @@ function GalleryFeed({ compact = false }) {
   const [category, setCategory] = useState('all');
   const [style, setStyle] = useState('All styles');
   const [search, setSearch] = useState('');
+  const [sort, setSort] = useState('featured');
   const [activeId, setActiveId] = useState(null);
 
   const active = galleryConcepts.find((item) => item.id === activeId);
@@ -21,7 +22,7 @@ function GalleryFeed({ compact = false }) {
       ? galleryConcepts.filter((item, index, items) => items.findIndex((other) => other.serviceId === item.serviceId) === index)
       : galleryConcepts;
 
-    return source.filter((item) => {
+    const filtered = source.filter((item) => {
       const matchesCategory = category === 'all' || category === item.serviceId;
       const matchesStyle = style === 'All styles' || style === item.style;
       const term = search.trim().toLowerCase();
@@ -29,7 +30,10 @@ function GalleryFeed({ compact = false }) {
         [item.title, item.subtitle, item.category, item.style, item.mood].some((value) => value.toLowerCase().includes(term));
       return matchesCategory && matchesStyle && matchesSearch;
     });
-  }, [compact, category, style, search]);
+    if (sort === 'alphabetical') return filtered.sort((a, b) => a.title.localeCompare(b.title));
+    if (sort === 'category') return filtered.sort((a, b) => a.category.localeCompare(b.category) || a.title.localeCompare(b.title));
+    return filtered;
+  }, [compact, category, style, search, sort]);
 
   useEffect(() => {
     if (!activeId) return undefined;
@@ -67,7 +71,15 @@ function GalleryFeed({ compact = false }) {
               <span className="inspo-sr">Filter by visual style</span>
               <select value={style} onChange={(event) => setStyle(event.target.value)}>{galleryStyles.map((item) => <option key={item}>{item}</option>)}</select>
             </label>
-            <span className="inspo-count">{visible.length} VISUAL CONCEPTS</span>
+            <label className="inspo-style-control inspo-sort-control">
+              <span className="inspo-sr">Sort concepts</span>
+              <select value={sort} onChange={(event) => setSort(event.target.value)} aria-label="Sort concepts">
+                <option value="featured">Featured</option>
+                <option value="alphabetical">A–Z</option>
+                <option value="category">Category</option>
+              </select>
+            </label>
+            <span className="inspo-count" aria-live="polite">{visible.length} VISUAL CONCEPTS</span>
           </div>
         </div>
       )}
