@@ -2,166 +2,33 @@ import { useState } from 'react';
 import GalleryFeed from './GalleryFeed';
 import './App.css';
 
-const ArrowUpRight = () => (
-  <svg viewBox="0 0 20 20" aria-hidden="true">
-    <path d="M5 15 15 5M6 5h9v9" />
-  </svg>
-);
-
-const ArrowRight = () => (
-  <svg viewBox="0 0 20 20" aria-hidden="true">
-    <path d="M3.5 10h13M10 3.5l6.5 6.5-6.5 6.5" />
-  </svg>
-);
-
-const services = [
-  { number: '01', title: 'Websites that work harder.', description: 'High-performing websites that make your brand impossible to ignore.', tag: 'WEB DEVELOPMENT', icon: '↗' },
-  { number: '02', title: 'E-commerce, made effortless.', description: 'Online stores built to turn curious visitors into happy customers.', tag: 'E-COMMERCE', icon: '▦' },
-  { number: '03', title: 'Software without limits.', description: 'Purpose-built web apps and tools for the way your business works.', tag: 'CUSTOM SOFTWARE', icon: '⌘' },
-];
-
+const Arrow = () => <svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 15 15 5M6 5h9v9" /></svg>;
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
-
   const closeMenu = () => setMenuOpen(false);
 
   return (
-    <div className="site-shell">
-      <div className="announcement">
-        <span className="announcement-dot" />
-        <span>Good ideas deserve great execution.</span>
-        <a href="/services">LET'S BUILD SOMETHING <ArrowUpRight /></a>
-      </div>
-
+    <div className="site-shell bnb-discovery-home">
+      <div className="announcement"><span className="announcement-dot" /><span>YOUR BUSINESS, WITH A NEW POINT OF VIEW.</span><a href="/services#enquiry">LET'S CREATE <Arrow /></a></div>
       <header className="site-header">
-        <a className="brand" href="#home" aria-label="BNB home" onClick={closeMenu}>
-          <img className="brand-logo" src="/brand/bnb-logo.svg" alt="" width="76" height="48" decoding="async" />
-          <span className="brand-name">BOARD N BYTE</span>
-        </a>
-
-        <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation" aria-expanded={menuOpen}>
-          <span /><span />
-        </button>
-
-        <nav className={menuOpen ? 'main-nav nav-open' : 'main-nav'}>
-          <a href="/services" onClick={closeMenu}>Services</a>
-          <a href="#gallery" onClick={closeMenu}>Design gallery</a>
-          <a href="/store" onClick={closeMenu}>Store</a>
-          <a href="#about" onClick={closeMenu}>About</a>
-        </nav>
-
-        <a className="header-cta" href="/services#enquiry">
-          Start a project <ArrowUpRight />
-        </a>
+        <a className="brand" href="#home" aria-label="BNB home" onClick={closeMenu}><img className="brand-logo" src="/brand/bnb-logo.svg" alt="" width="76" height="48" decoding="async" /><span className="brand-name">BOARD N BYTE</span></a>
+        <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation" aria-expanded={menuOpen}><span /><span /></button>
+        <nav className={menuOpen ? 'main-nav nav-open' : 'main-nav'} aria-label="Main navigation"><a href="#discover" onClick={closeMenu}>Discover</a><a href="#how" onClick={closeMenu}>How it works</a><a href="#about" onClick={closeMenu}>About BNB</a></nav>
+        <a className="header-cta" href="/services#enquiry">Build my website <Arrow /></a>
       </header>
-
       <main>
-        <section className="hero section-wrap" id="home">
-          <div className="hero-copy">
-            <div className="eyebrow"><span className="eyebrow-line" /> YOUR NEXT MOVE STARTS HERE</div>
-            <h1>Build better.<br /><span>Think bigger.</span></h1>
-            <p className="hero-description">A digital studio and tech store for people who are building what’s next. From your first website to your next desk setup — we’ve got you.</p>
-            <div className="hero-actions">
-              <a className="button button-dark" href="#services">Explore BNB <ArrowUpRight /></a>
-              <a className="text-link" href="#about">Get to know us <ArrowRight /></a>
-            </div>
-            <div className="hero-footnote"><span className="status-pulse" /> INDEPENDENT DIGITAL STUDIO <span className="footnote-divider">/</span> BUILT FOR WHAT'S NEXT</div>
-          </div>
-
-          <div className="hero-panels">
-            <a className="hero-panel panel-services" href="/services">
-              <div className="panel-top"><span>01 / DIGITAL SERVICES</span><span className="panel-arrow"><ArrowUpRight /></span></div>
-              <div className="service-art" aria-hidden="true">
-                <div className="art-window">
-                  <div className="art-window-bar"><i /><i /><i /><span>yourbrand.studio</span></div>
-                  <div className="art-window-content"><div className="art-kicker">MAKE IT MATTER</div><div className="art-headline">Ideas into<br /><em>experiences.</em></div><div className="art-button">EXPLORE <b>↗</b></div></div>
-                </div>
-                <div className="art-orbit orbit-one" /><div className="art-orbit orbit-two" /><div className="art-star">✳</div>
-              </div>
-              <div className="panel-bottom"><div><h2>Digital Services</h2><p>Websites, software & digital experiences.</p></div><span className="circle-arrow"><ArrowUpRight /></span></div>
-            </a>
-
-            <a className="hero-panel panel-store" href="/store">
-              <div className="panel-top"><span>02 / TECH STORE</span><span className="panel-arrow"><ArrowUpRight /></span></div>
-              <div className="store-art" aria-hidden="true">
-                <div className="keyboard">
-                  {Array.from({ length: 4 }).map((_, row) => <div className="key-row" key={row}>{Array.from({ length: row === 3 ? 6 : 10 }).map((__, key) => <i key={key} className={(row + key) % 7 === 0 ? 'key key-accent' : 'key'} />)}</div>)}
-                </div>
-                <div className="mouse-art"><div /></div>
-                <div className="store-art-label">SET UP YOUR SPACE<span>CURATED TECH ESSENTIALS</span></div>
-                <div className="art-plus">+</div>
-              </div>
-              <div className="panel-bottom"><div><h2>Tech Store</h2><p>PC accessories & everyday tech.</p></div><span className="circle-arrow"><ArrowUpRight /></span></div>
-            </a>
-          </div>
+        <section className="bnb-discovery-hero section-wrap" id="home">
+          <div className="bnb-hero-top"><span className="bnb-hero-chip"><i /> A CREATIVE FEED BY BOARD N BYTE</span><span className="bnb-hero-index">IDEAS MADE VISIBLE — 2026</span></div>
+          <div className="bnb-hero-grid"><div><h1>Your business.<br/><em>Imagine the next.</em></h1><p>Explore visual directions, brand worlds and website ideas made to spark what your business could become. Find the feeling. We’ll build the experience.</p><div className="bnb-hero-actions"><a className="button button-dark" href="#discover">Explore ideas <Arrow /></a><a className="bnb-quiet-link" href="/services#enquiry">Have a brief already? <span>Let’s talk <Arrow /></span></a></div></div><div className="bnb-hero-art" aria-label="Abstract brand inspiration artwork"><div className="bnb-art-window"><div className="bnb-art-window-head"><span>YOUR NEXT CHAPTER</span><span>BNB / STUDIO</span></div><div className="bnb-art-title">MAKE<br/><b>YOUR</b><br/><i>MARK.</i></div><div className="bnb-art-foot"><span>DESIGN THAT MOVES BUSINESS FORWARD</span><span>✳</span></div></div><div className="bnb-art-sticker">IDEAS<br/>INTO<br/><b>IMPACT</b></div><div className="bnb-art-orbit" /></div></div>
+          <div className="bnb-hero-meta"><span><i/> DESIGN INSPIRATION FOR AMBITIOUS BUSINESSES</span><a href="#discover">SCROLL TO EXPLORE ↓</a></div>
         </section>
-
-        <section className="trust-strip">
-          <div className="section-wrap trust-inner"><span>ONE BRAND.</span><span className="trust-symbol">✳</span><span>TWO WORLDS.</span><span className="trust-divider" /><span className="trust-muted">DIGITAL THINKING MEETS EVERYDAY TECH.</span></div>
-        </section>
-
-        <section className="services-section section-wrap" id="services">
-          <div className="section-heading">
-            <div><div className="eyebrow"><span className="eyebrow-line" /> WHAT WE CAN BUILD</div><h2>Big ideas.<br /><span>Built properly.</span></h2></div>
-            <div className="heading-aside"><p>From a sharp online presence to software that solves real problems, we turn ambitious ideas into useful digital experiences.</p><a className="text-link" href="/services#enquiry">Tell us what you're thinking <ArrowRight /></a></div>
-          </div>
-
-          <div className="service-list">
-            {services.map((service) => (
-              <a className="service-row" href={service.number === '01' ? '/services#business' : service.number === '02' ? '/services#commerce' : '/services#custom'} key={service.number}>
-                <span className="service-number">{service.number}</span><div className="service-main"><span className="service-tag">{service.tag}</span><h3>{service.title}</h3><p>{service.description}</p></div><span className="service-icon">{service.icon}</span><span className="service-link"><ArrowUpRight /></span>
-              </a>
-            ))}
-          </div>
-        </section>
-
-        <section className="gallery-section" id="gallery">
-          <div className="section-wrap">
-            <div className="section-heading gallery-heading">
-              <div><div className="eyebrow"><span className="eyebrow-line" /> THE BNB DESIGN GALLERY</div><h2>Imagine your business.<br /><span>In a new light.</span></h2></div>
-              <div className="heading-aside"><p>A creative feed of possibilities for your business. Find a direction that sparks something—and let’s build a version that’s yours.</p><a className="text-link" href="/gallery">See all design ideas <ArrowRight /></a></div>
-            </div>
-            <GalleryFeed compact />
-          </div>
-        </section>
-
-        <section className="store-section section-wrap" id="store" aria-labelledby="store-heading">
-          <div className="store-coming-soon">
-            <div className="store-coming-copy">
-              <div className="eyebrow"><span className="eyebrow-line" /> 02 / THE BNB TECH STORE</div>
-              <span className="store-launch-label"><span className="status-pulse" /> STORE EXPERIENCE LIVE</span>
-              <h2 id="store-heading">Good gear.<br /><span>Meet your setup.</span></h2>
-              <p>Explore our retail-style Tech Store, discover PC parts and peripherals, and try the working shopping experience. Demo items are illustrative; real listings will roll out in phases.</p>
-              <div className="store-launch-actions">
-                <a className="button button-dark" href="/store">Explore BNB Tech Store <ArrowUpRight /></a>
-                <a className="text-link" href="mailto:contact.boardnbyte@gmail.com?subject=BNB%20Tech%20Enquiry">Ask us about tech <ArrowRight /></a>
-              </div>
-            </div>
-            <div className="store-coming-visual" aria-hidden="true">
-              <div className="store-orbit-one" /><div className="store-orbit-two" />
-              <span className="store-big-symbol">⌘</span>
-              <div className="store-visual-label">BOARD N BYTE / TECH STORE <span>READY TO EXPLORE ✳</span></div>
-            </div>
-          </div>
-        </section>
-
-        <section className="about-band" id="about">
-          <div className="section-wrap about-inner"><div className="eyebrow"><span className="eyebrow-line" /> A LITTLE ABOUT BNB</div><h2>We like making<br />things <span>make sense.</span></h2><div className="about-bottom"><p>BNB brings digital services and useful technology together under one roof. One team, thoughtful work, and a belief that the details matter.</p><a className="button button-light" href="/services#enquiry">Plan a project <ArrowUpRight /></a></div><div className="about-stamp">BNB<br /><span>BUILD<br />WHAT'S<br />NEXT</span></div></div>
-        </section>
-
-        <section className="contact-section section-wrap" id="contact">
-          <div><div className="eyebrow"><span className="eyebrow-line" /> HAVE SOMETHING IN MIND?</div><h2>Let's make<br /><span>it happen.</span></h2></div>
-          <div className="contact-right"><p>Have a project to build, a question to ask, or just want to say hello? Our inbox is open.</p><a className="contact-direct-link" href="mailto:contact.boardnbyte@gmail.com">contact.boardnbyte@gmail.com <ArrowUpRight /></a><a className="button button-dark" href="/services#enquiry">Send a project enquiry <ArrowUpRight /></a><span>PROJECT ENQUIRIES ARE OPEN</span></div>
-        </section>
+        <section className="bnb-discover-section" id="discover"><div className="section-wrap"><div className="bnb-section-heading"><div><span className="bnb-overline">THE IDEA FEED / 01</span><h2>Find the look.<br/><em>Feel the possibility.</em></h2></div><p>Not off-the-shelf templates. A collection of creative directions to help you picture your brand online—from bold storefronts to polished business experiences.</p></div><GalleryFeed /></div></section>
+        <section className="bnb-how-section section-wrap" id="how"><div className="bnb-how-intro"><span className="bnb-overline">FROM SPARK TO SITE / 02</span><h2>See it.<br/><em>Shape it. Build it.</em></h2></div><div className="bnb-how-steps"><article><span>01</span><h3>Find your direction</h3><p>Browse the feed and save the feeling, layout or visual style that speaks to your business.</p></article><article><span>02</span><h3>Tell us your vision</h3><p>Share your brand, audience and goals. We’ll turn inspiration into a tailored plan.</p></article><article><span>03</span><h3>Make it real</h3><p>BNB designs and develops your website around your business—not someone else’s template.</p></article></div><a className="bnb-how-cta" href="/services#enquiry">Start with your idea <Arrow /></a></section>
+        <section className="bnb-about-section" id="about"><div className="section-wrap bnb-about-inner"><div><span className="bnb-overline">A LITTLE ABOUT BNB / 03</span><h2>Digital ideas.<br/><em>Real-world ambition.</em></h2></div><div><p>Board N Byte is an independent digital studio helping businesses turn ideas into thoughtful websites and useful digital experiences. The feed is your inspiration; the final build is made around you.</p><a href="/services#enquiry">Tell us what you’re building <Arrow /></a></div></div></section>
       </main>
-
-      <footer className="site-footer">
-        <div className="section-wrap footer-main"><a className="brand footer-brand" href="#home"><img className="brand-logo" src="/brand/bnb-logo.svg" alt="" width="76" height="48" decoding="async" /><span className="brand-name">BOARD N BYTE</span></a><p>Digital ideas. Real-world tech.<br />Built for what's next.</p><div className="footer-links"><a href="/services">Services</a><a href="#gallery">Design gallery</a><a href="/store">Tech Store</a><a href="#contact">Contact</a><a href="/privacy">Privacy notice</a><a href="mailto:contact.boardnbyte@gmail.com">Email BNB</a></div><a className="back-top" href="#home">BACK TO TOP ↑</a></div>
-        <div className="section-wrap footer-bottom"><span>© {new Date().getFullYear()} BNB — BOARD N BYTE</span><span>MADE WITH INTENTION. <b>✳</b></span><span>INDIA</span></div>
-      </footer>
+      <footer className="site-footer bnb-discovery-footer"><div className="section-wrap footer-main"><a className="brand footer-brand" href="#home"><img className="brand-logo" src="/brand/bnb-logo.svg" alt="" width="76" height="48" decoding="async"/><span className="brand-name">BOARD N BYTE</span></a><p>Ideas for what's next.<br/>Built around your business.</p><div className="footer-links"><a href="#discover">Discover</a><a href="#how">How it works</a><a href="/services#enquiry">Project enquiry</a><a href="/privacy">Privacy notice</a><a href="mailto:contact.boardnbyte@gmail.com">Email BNB</a></div><a className="back-top" href="#home">BACK TO TOP ↑</a></div><div className="section-wrap footer-bottom"><span>© {new Date().getFullYear()} BNB — BOARD N BYTE</span><span>MADE WITH INTENTION. <b>✳</b></span><span>INDIA</span></div></footer>
     </div>
   );
 }
-
 export default App;
