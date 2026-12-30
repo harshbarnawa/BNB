@@ -1,0 +1,267 @@
+{
+  "styles": [
+    "All styles",
+    "Editorial",
+    "Organic",
+    "Minimal",
+    "Bold",
+    "Bento",
+    "Glass",
+    "Functional",
+    "Soft UI"
+  ],
+  "concepts": [
+    {
+      "id": "oak-stone",
+      "serviceId": "business",
+      "category": "Business websites",
+      "title": "Oak & Stone",
+      "subtitle": "Architect studio",
+      "style": "Editorial",
+      "mood": "Dark",
+      "colors": [
+        "#171a1b",
+        "#c6bbaa",
+        "#eee7da"
+      ],
+      "media": {
+        "type": "image",
+        "src": "/gallery/oak-stone.svg",
+        "alt": "Oak & Stone website design concept",
+        "position": "center"
+      },
+      "description": "Confident typography, architectural imagery and a restrained premium palette. Suited to studios, agencies and professional firms."
+    },
+    {
+      "id": "alma-wellness",
+      "serviceId": "business",
+      "category": "Business websites",
+      "title": "Alma Wellness",
+      "subtitle": "Wellness & lifestyle",
+      "style": "Organic",
+      "mood": "Light",
+      "colors": [
+        "#eff1e6",
+        "#537c61",
+        "#dfe6d4"
+      ],
+      "media": {
+        "type": "image",
+        "src": "/gallery/alma-wellness.svg",
+        "alt": "Alma Wellness website design concept",
+        "position": "center"
+      },
+      "description": "An approachable natural aesthetic with elegant whitespace, earthy tones and an easy booking-focused layout."
+    },
+    {
+      "id": "form-furniture",
+      "serviceId": "commerce",
+      "category": "E-commerce websites",
+      "title": "Form House",
+      "subtitle": "Furniture storefront",
+      "style": "Minimal",
+      "mood": "Warm",
+      "colors": [
+        "#f4ebdc",
+        "#7e503a",
+        "#28241f"
+      ],
+      "media": {
+        "type": "image",
+        "src": "/gallery/form-furniture.svg",
+        "alt": "Form House website design concept",
+        "position": "center"
+      },
+      "description": "Product-first editorial shopping with polished typography and ample room to showcase each product."
+    },
+    {
+      "id": "mode-streetwear",
+      "serviceId": "commerce",
+      "category": "E-commerce websites",
+      "title": "Mode 1998",
+      "subtitle": "Streetwear launch",
+      "style": "Bold",
+      "mood": "Vibrant",
+      "colors": [
+        "#e9ff5f",
+        "#121712",
+        "#ef655c"
+      ],
+      "media": {
+        "type": "image",
+        "src": "/gallery/mode-streetwear.svg",
+        "alt": "Mode 1998 website design concept",
+        "position": "center"
+      },
+      "description": "High-impact campaigns, bold type and energetic visuals for a fashion or product-drop storefront."
+    },
+    {
+      "id": "atelier-noir",
+      "serviceId": "portfolio",
+      "category": "Portfolio websites",
+      "title": "Atelier Noir",
+      "subtitle": "Creative direction portfolio",
+      "style": "Editorial",
+      "mood": "Dark",
+      "colors": [
+        "#111111",
+        "#cdc7bc",
+        "#f9f8f6"
+      ],
+      "media": {
+        "type": "image",
+        "src": "/gallery/atelier-noir.svg",
+        "alt": "Atelier Noir website design concept",
+        "position": "center"
+      },
+      "description": "A gallery-like portfolio with strong visual hierarchy, monochrome presentation and a distinct art-director feel."
+    },
+    {
+      "id": "ruby-creative",
+      "serviceId": "portfolio",
+      "category": "Portfolio websites",
+      "title": "Ruby Studio",
+      "subtitle": "Independent designer",
+      "style": "Bold",
+      "mood": "Colorful",
+      "colors": [
+        "#fee3d4",
+        "#e44c3a",
+        "#2c3f91"
+      ],
+      "media": {
+        "type": "image",
+        "src": "/gallery/ruby-creative.svg",
+        "alt": "Ruby Studio website design concept",
+        "position": "center"
+      },
+      "description": "Expressive personal branding, playful visual blocks and a personality-led introduction to selected work."
+    },
+    {
+      "id": "atlas-analytics",
+      "serviceId": "saas",
+      "category": "SaaS & dashboards",
+      "title": "Atlas Analytics",
+      "subtitle": "Growth metrics dashboard",
+      "style": "Bento",
+      "mood": "Light",
+      "colors": [
+        "#eaf0ed",
+        "#27755e",
+        "#182f2b"
+      ],
+      "media": {
+        "type": "image",
+        "src": "/gallery/atlas-analytics.svg",
+        "alt": "Atlas Analytics website design concept",
+        "position": "center"
+      },
+      "description": "Organised data cards, clear navigation and a functional analytical layout for business software."
+    },
+    {
+      "id": "aether-console",
+      "serviceId": "saas",
+      "category": "SaaS & dashboards",
+      "title": "Aether Console",
+      "subtitle": "Product workspace",
+      "style": "Glass",
+      "mood": "Dark",
+      "colors": [
+        "#0b152c",
+        "#65e2db",
+        "#6962d7"
+      ],
+      "media": {
+        "type": "image",
+        "src": "/gallery/aether-console.svg",
+        "alt": "Aether Console website design concept",
+        "position": "center"
+      },
+      "description": "A refined dark dashboard with layered glass surfaces and readable metrics as the focus."
+    },
+    {
+      "id": "nova-launch",
+      "serviceId": "landing",
+      "category": "Landing pages",
+      "title": "Nova AI",
+      "subtitle": "Product launch page",
+      "style": "Glass",
+      "mood": "Dark",
+      "colors": [
+        "#171727",
+        "#a78cff",
+        "#37dac4"
+      ],
+      "media": {
+        "type": "image",
+        "src": "/gallery/nova-launch.svg",
+        "alt": "Nova AI website design concept",
+        "position": "center"
+      },
+      "description": "Distinctive product marketing with confident messaging, luminous depth and one primary conversion action."
+    },
+    {
+      "id": "heyday-event",
+      "serviceId": "landing",
+      "category": "Landing pages",
+      "title": "Heyday",
+      "subtitle": "Creative event campaign",
+      "style": "Bold",
+      "mood": "Vibrant",
+      "colors": [
+        "#fff0b6",
+        "#e34e43",
+        "#131313"
+      ],
+      "media": {
+        "type": "image",
+        "src": "/gallery/heyday-event.svg",
+        "alt": "Heyday website design concept",
+        "position": "center"
+      },
+      "description": "Poster-inspired marketing design with expressive typography, strong contrast and a direct call to action."
+    },
+    {
+      "id": "flowdesk-workspace",
+      "serviceId": "custom",
+      "category": "Custom web applications",
+      "title": "Flowdesk",
+      "subtitle": "Team workflow tool",
+      "style": "Functional",
+      "mood": "Light",
+      "colors": [
+        "#e8ecee",
+        "#208c9b",
+        "#1c343a"
+      ],
+      "media": {
+        "type": "image",
+        "src": "/gallery/flowdesk-workspace.svg",
+        "alt": "Flowdesk website design concept",
+        "position": "center"
+      },
+      "description": "A task-focused workspace with clear status columns, simple navigation and functional interface patterns."
+    },
+    {
+      "id": "kinetic-booking",
+      "serviceId": "custom",
+      "category": "Custom web applications",
+      "title": "Kinetic Booking",
+      "subtitle": "Appointment platform",
+      "style": "Soft UI",
+      "mood": "Light",
+      "colors": [
+        "#eef1fc",
+        "#6259b9",
+        "#262546"
+      ],
+      "media": {
+        "type": "image",
+        "src": "/gallery/kinetic-booking.svg",
+        "alt": "Kinetic Booking website design concept",
+        "position": "center"
+      },
+      "description": "Soft, approachable booking software with calendar patterns, upcoming sessions and intuitive controls."
+    }
+  ]
+}
