@@ -89,3 +89,9 @@
 .inspo-view-all{border-color:#e2e7e2}
 @media(max-width:1050px){.inspo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.inspo-grid{grid-template-columns:1fr;gap:16px}.inspo-card{border-radius:14px}.inspo-card-image{aspect-ratio:1.45}.inspo-modal{border-radius:14px}.inspo-modal-detail{padding:26px 20px 24px}}
+
+/* Media manifest rendering: images, animated GIFs and inline video */
+.inspo-card-image>.studio-media-element{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.inspo-card:hover .inspo-card-image>.studio-media-element{transform:scale(1.045)}
+.inspo-modal-image>.studio-media-element{width:100%;height:100%;max-height:calc(100vh - 90px);object-fit:contain;display:block}
+.inspo-modal-image video.studio-media-element{object-fit:contain;background:#e8ece7}
